@@ -1,3 +1,3 @@
-find . -type f -name "a*" -ls
-find . -type f -name "*z" -ls
-find . -type f -name "z*a" -ls
+find . -type f -name "a*"
+find . -type f -name "*z"
+find . -type f -name "z*a"
