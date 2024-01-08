@@ -1,2 +1,1 @@
-find . -type f -name "*.sh" | sort -r | while read -r file; do echo "< $file"
-done 
+find . -name "*.sh" -printf "%f/n" | sed 's/.sh//g'
