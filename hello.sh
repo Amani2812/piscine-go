@@ -1,1 +1,1 @@
-echo "amahmed!"
+echo "Hello amahmed!"
