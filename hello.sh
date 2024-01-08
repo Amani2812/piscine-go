@@ -1,1 +1,1 @@
-echo "Amani Ahmed!"
+echo "amahmed!"
