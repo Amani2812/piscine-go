@@ -1,1 +1,1 @@
-ls -1 | awk 'NR%2'
+ls -1 | sed '0~2d'
