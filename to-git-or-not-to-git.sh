@@ -1,1 +1,1 @@
-curl "https://learn.01founders.co/assets/superhero/all.json" | jq ".[119].name, [119].gender, [119].power"
+curl "https://learn.01founders.co/assets/superhero/all.json" | jq ".[119].name, .[119].appearance.gender, .[119].powerstats.power"
