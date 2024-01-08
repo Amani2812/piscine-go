@@ -1,1 +1,1 @@
-find . -name "*.sh" -printf "%f/n" | sed 's/.sh//g'
+find . -name "*.sh" -printf "%f\n" | sed 's/.sh//g'
