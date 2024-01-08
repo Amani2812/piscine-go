@@ -1,0 +1,5 @@
+finalValue=""
+for i in $ (ls  -p -m -c);
+do finalValue="${finalValue}$(i)";
+done;
+echo $finalValue
