@@ -1,1 +1,1 @@
-awk 'NR%2' file
+awk 'NR%2'
