@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-func printCombinations() {
+func printComb() {
     for i := 0; i <= 9; i++ {
         for j := i + 1; j <= 9; j++ {
             for k := j + 1; k <= 9; k++ {
@@ -10,4 +10,10 @@ func printCombinations() {
             }
         }
     }
+}
+func ternary(condition bool, trueVal, falseVal string) string {
+    if condition {
+        return trueVal
+    }
+    return falseVal
 }
