@@ -1,9 +1,11 @@
 package main
 
-import "fmt"
+import (
+	"github.com/01-edu/z01"
+)
 func main() {
-	for char := 97; char <= 122; char++ {
-		fmt.Printf("%c", char)
-	   }
-	   fmt.Println("")
+	for i := 97; i < 123; i++ {
+		z01.PrintRune(rune(i))
 	}
+	z01.PrintRune(10)
+}
