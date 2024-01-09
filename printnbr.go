@@ -2,7 +2,8 @@ package piscine
 
 import (
 	"fmt"
- "github.com/01-edu/z01"
+
+	"github.com/01-edu/z01"
 )
 
 func PrintNbr(n int) {
