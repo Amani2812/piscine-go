@@ -1,11 +1,13 @@
 package main
 
-import "fmt"
+import (
+	"github.com/01-edu/z01"
+)
 
 func IsNegative(nb int) {
 	if nb < 0 {
-		fmt.Print("T")
+		z01.PrintRune('T')
 	} else {
-		fmt.Print("F")
+		z01.PrintRune('F')
 	}
 }
