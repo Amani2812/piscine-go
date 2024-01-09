@@ -1,21 +1,30 @@
 package piscine
 
-import ("github.com/01-edu/z01"
+import (
+	"fmt"
+	"github.com/01-edu/z01"
 )
 
 func PrintNbr(n int) {
 	if n < 0 {
 		z01.PrintRune('-')
-		n = -n
+		n *= -1
+	} else if n == 0 {
+		z01.PrintRune('0')
+		return
 	}
-	if n >= 10 {
-		PrintNbr(n / 10)
+
+	printDigits(n)
+}
+
+func printDigits(n int) {
+	if n/10 != 0 {
+		printDigits(n / 10)
 	}
-	z01.PrintRune(rune('0' + n%10))
+	z01.PrintRune(rune(n%10 + '0'))
 }
 
 func main() {
-	// Example usage:
 	PrintNbr(-123)
 	PrintNbr(0)
 	PrintNbr(123)
