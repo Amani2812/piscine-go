@@ -1,13 +1,9 @@
 package main
 
-import (
-    "fmt"
-)
-
+import "fmt"
 func main() {
-
-    for ch := 'a'; ch <= 'z'; ch++ {
-        fmt.Printf("%c   ", ch)
-    }
-    fmt.Println()
+	for i := 'a'; i <='z'; i++ {
+		fmt.Print(string(i))
+	}
+	fmt.Print()
 }
