@@ -2,8 +2,8 @@ package main
 
 import "fmt"
 func main() {
-	for i := 'a'; i <='z'; i++ {
-		fmt.Print(string(i))
+	for char := 97; char <= 122; char++ {
+		fmt.Printf("%c", char)
+	   }
+	   fmt.Println("")
 	}
-	fmt.Print()
-}
