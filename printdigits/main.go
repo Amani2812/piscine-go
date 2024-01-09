@@ -5,7 +5,7 @@ import (
 )
 
 func main() {
-	for i := 0; i < 9; i++ {
+	for i := 48; i < 58; i++ {
 		z01.PrintRune(rune(i))
 	}
 	z01.PrintRune(10)
