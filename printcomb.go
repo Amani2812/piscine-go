@@ -1,19 +1,21 @@
-package main
+package piscine
 
-import "fmt"
+import "github.com/01-edu/z01"
 
-func printComb() {
-    for i := 0; i <= 9; i++ {
-        for j := i + 1; j <= 9; j++ {
-            for k := j + 1; k <= 9; k++ {
-                fmt.Print(fmt.Sprintf("%d%d%d%s", i, j, k, ternary(k == 9, "\n", ", ")))
-            }
-        }
-    }
-}
-func ternary(condition bool, trueVal, falseVal string) string {
-    if condition {
-        return trueVal
-    }
-    return falseVal
+func PrintComb() {
+	for i := '0'; i <= '7'; i++ {
+		for j := i + 1; j <= '8'; j++ {
+			for k := j + 1; k <= '9'; k++ {
+				z01.PrintRune(i)
+				z01.PrintRune(j)
+				z01.PrintRune(k)
+				if i == '7' && j == '8' && k == '9' {
+					z01.PrintRune(10)
+					return
+				}
+				z01.PrintRune(',')
+				z01.PrintRune(' ')
+			}
+		}
+	}
 }
