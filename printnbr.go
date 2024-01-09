@@ -23,10 +23,3 @@ func printDigits(n int) {
 	}
 	z01.PrintRune(rune(n%10 + '0'))
 }
-
-func main() {
-	PrintNbr(-123)
-	PrintNbr(0)
-	PrintNbr(123)
-	z01.PrintRune('\n')
-}
