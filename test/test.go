@@ -1,12 +1,12 @@
-// package main
+package main
 
-// import (
-// 	"fmt"
+import (
+	"fmt"
 
-// 	"piscine"
-// )
-// func main() {
-// 	n := 0
-// 	piscine.PointOne(&n)
-// 	fmt.Println(n)
-// }
+	"piscine"
+)
+func main() {
+	n := 0
+	piscine.PointOne(&n)
+	fmt.Println(n)
+}
