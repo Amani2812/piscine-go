@@ -1,10 +1,10 @@
 package piscine
 
-import (
-  "piscine" 
-  "fmt"
-       )
 func StrLen(s string) int {
-	count := piscine.RuneCountInString(string)
-	return count 
+	count := 0
+	runes := []rune(s)
+	for i := 0; i < len(runes); i++ {
+		count++
+	}
+	return count
 }
