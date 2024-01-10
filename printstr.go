@@ -9,6 +9,5 @@ func PrintStr(str string) {
 
 	for _, word := range stringT {
 		z01.PrintRune(rune(word))
-	
 	}
 }
