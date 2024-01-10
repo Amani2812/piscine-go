@@ -5,9 +5,9 @@ import (
 
 	"piscine"
 )
-
 func main() {
-	n := 0
-	piscine.PointOne(&n)
-	fmt.Println(n)
+	piscine.PrintNbr(-123)
+	piscine.PrintNbr(0)
+	piscine.PrintNbr(123)
+	z01.PrintRune('\n')
 }
