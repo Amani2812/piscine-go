@@ -5,6 +5,7 @@ import (
 
 	"piscine"
 )
+
 func main() {
 	piscine.PrintNbr(-123)
 	piscine.PrintNbr(0)
