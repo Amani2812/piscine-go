@@ -1,7 +1,10 @@
 package piscine
 
-import ("unicode/utf8")
+import (
+  "piscine" 
+  "fmt"
+       )
 func StrLen(s string) int {
-	count := utf8.RuneCountInString(string)
+	count := piscine.RuneCountInString(string)
 	return count 
 }
