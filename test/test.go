@@ -14,8 +14,7 @@ func main() {
 
 	a := 8
 	b := 9
-    piscine.Swap(&a, &b)
+	piscine.Swap(&a, &b)
 	fmt.Println(a)
-	fmt.Println(b);
-
+	fmt.Println(b)
 }
