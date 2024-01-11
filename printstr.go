@@ -5,10 +5,7 @@ import (
 )
 
 func PrintStr(str string) {
-	stringT := []rune(str)
-
-	// for _, word := range stringT {
-	z01.PrintRune(rune(word))
+	for _, char := range str {
+		z01.PrintRune(rune(char))
+	}
 }
-
-// }
