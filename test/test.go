@@ -1,12 +1,12 @@
-package main
+// package main
 
-import (
-	"fmt"
+// import (
+// 	"fmt"
 
-	"piscine"
-)
+// 	"piscine"
+// )
 
-func main() {
+// func main() {
 	// piscine.PrintNbr(-123)
 	// piscine.PrintNbr(0)
 	// piscine.PrintNbr(123)
@@ -20,4 +20,4 @@ func main() {
 	// str := "Armani"
 	// value := piscine.StrRev(str)
 	// fmt.Println(value)
-}
+// }
