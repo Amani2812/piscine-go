@@ -7,4 +7,8 @@ func StrLen(s string) int {
 		count++
 	}
 	return count
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> af226da731b1b9805e4eacb95a3df16f0e4b0853
