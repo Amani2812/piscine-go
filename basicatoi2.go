@@ -1,8 +1,14 @@
 package piscine
 
 func BasicAtoi2(str string) int {
-	v := "0"
-	if s, err := strconv.Atoi(v); err == nil {
-		return 0
+
+	var result int
+	for _, strDigit := range str {
+		if !(strDigit >= '0' && strDigit <= '9') {
+			return 0
+		}
+		
+		result = result*10 + int(strDigit-'0')
 	}
+	return result
 }
