@@ -8,6 +8,7 @@ func PrintStr(str string) {
 	stringT := []rune(str)
 
 	// for _, word := range stringT {
-		z01.PrintRune(rune(word))
-	}
+	z01.PrintRune(rune(word))
+}
+
 // }
