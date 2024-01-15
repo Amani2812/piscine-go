@@ -6,6 +6,6 @@ func Fibonacci(index int) int {
 	} else if index == 1 || index == 0 {
 		return 1
 	} else {
-		return index * Fibonacci(index-1)
+		return index * Fibonacci(index)
 	}
 }
