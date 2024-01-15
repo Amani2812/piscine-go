@@ -5,7 +5,7 @@ func RecursiveFactorial(nb int) int {
 		return 0
 	} else if nb == 1 || nb == 0 {
 		return 1
-	} else { 
+	} else {
 		return nb * RecursiveFactorial(nb-1)
 	}
 }
