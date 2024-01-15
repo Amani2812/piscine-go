@@ -1,0 +1,11 @@
+package piscine
+
+func Fibonacci(index int) int {
+	if index < 0 || index > 20 {
+		return 0
+	} else if index == 1 || index == 0 {
+		return 1
+	} else {
+		return index * Fibonacci(index-1)
+	}
+}
