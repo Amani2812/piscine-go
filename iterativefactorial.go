@@ -9,5 +9,3 @@ func IterativeFactorial(nb int) int {
 		return nb * IterativeFactorial(nb-1)
 	}
 }
-
-// 5 * 4! = 5 * 4 * 3 * 2 *1
