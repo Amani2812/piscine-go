@@ -5,8 +5,8 @@ func IsUpper(s string) bool {
 
 	for i := range s {
 		if runes[i] >= 65 && runes[i] <= 90 {
-			return false
+			return true
 		}
 	}
-	return true
+	return false
 }
