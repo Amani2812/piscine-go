@@ -5,5 +5,5 @@ func AlphaCount(s string) int {
 	for i := 97; i < 122; i++ {
 		count++
 	}
-	return count
+	return  0
 }
