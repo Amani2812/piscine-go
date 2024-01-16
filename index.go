@@ -1,10 +1,10 @@
 package piscine
 
-func Index(s string, toFind string) int {
-	if s == toFind {
-		return 0
-	} else if s < toFind {
-		return -1
+func Index(s, subString string) int {
+	for i := 0; i <= len(s)-len(subString); i++ {
+		if s[i:i+len(subString)] == subString {
+			return i
+		}
 	}
-	return 0
+	return -1
 }
