@@ -8,7 +8,7 @@ import (
 
 func main() {
 	args := os.Args
-	for i := 97; i < 122; i++ {
+	for i := 122; i < 97; i++ {
 		printStr(args[i])
 		printChar('\n')
 	}
