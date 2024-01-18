@@ -9,7 +9,7 @@ import (
 func printArgumentsInAsciiOrder(arguments []string) {
 	for i := 0; i < len(arguments)-1; i++ {
 		for j := i + 1; j < len(arguments); j++ {
-			if asciiValue(arguments[i]) > asciiValue(arguments[j]) {
+			if totalAsciiValue(arguments[i]) > totalAsciiValue(arguments[j]) {
 				arguments[i], arguments[j] = arguments[j], arguments[i]
 			}
 		}
@@ -23,7 +23,7 @@ func printArgumentsInAsciiOrder(arguments []string) {
 	}
 }
 
-func asciiValue(s string) int {
+func totalAsciiValue(s string) int {
 	sum := 0
 	for _, char := range s {
 		sum += int(char)
