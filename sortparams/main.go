@@ -13,7 +13,7 @@ func main() {
 	for l := range args {
 		length = l
 	}
-	for i := length - 1; i > 97; i++ {
+	for i := length - 1; i > 0; i++ {
 		for _, j := range args[i] {
 			z01.PrintRune(j)
 		}
