@@ -9,12 +9,12 @@ import (
 func main() {
 	// it prints the command-line arguments
 	args := os.Args
-	var length int 
+	var length int
 	for l := range args {
 		length = l
 	}
-	for i := length ;i>0;i--{
-		for _,j := range args[i]{
+	for i := length; i > 0; i-- {
+		for _, j := range args[i] {
 			z01.PrintRune(j)
 		}
 		z01.PrintRune('\n')
