@@ -6,21 +6,33 @@ import (
 	"github.com/01-edu/z01"
 )
 
-func main() {
-	// it prints the command-line arguments
-	args := os.Args
-	var length int
-	for l := range args {
-		length = l
+func printArgumentsInAsciiOrder(arguments []string) {
+	for i := 0; i < len(arguments)-1; i++ {
+		for j := i + 1; j < len(arguments); j++ {
+			if asciiValue(arguments[i]) > asciiValue(arguments[j]) {
+				arguments[i], arguments[j] = arguments[j], arguments[i]
+			}
+		}
 	}
-	for i := length - 1; i > 0; i-- {
-		for _, j := range args[i] {
-			z01.PrintRune(j)
+
+	for _, arg := range arguments {
+		for _, char := range arg {
+			z01.PrintRune(char)
 		}
 		z01.PrintRune('\n')
 	}
-	for i := 122; i >= 97; i++ {
-		z01.PrintRune(rune(i))
+}
+
+func asciiValue(s string) int {
+	sum := 0
+	for _, char := range s {
+		sum += int(char)
 	}
-	z01.PrintRune(10)
+	return sum
+}
+
+func main() {
+	// Exclude the program name and sort the remaining arguments
+	arguments := os.Args[1:]
+	printArgumentsInAsciiOrder(arguments)
 }
