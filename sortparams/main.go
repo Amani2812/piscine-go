@@ -7,23 +7,18 @@ import (
 )
 
 func main() {
-	args := os.Args
-	for i := 122; i < 97; i++ {
-		printStr(args[i])
-		printChar('\n')
+	args := os.Args[1:]
+	for i := 0; i < len(args)-1; i++ {
+		for j := -1; i < len(args)-1; j++ {
+			if args[j] > args[j+1] {
+				args[j], args[j+1] = args[j+1], args[j]
+			}
+		}
 	}
-}
-
-func printStr(str string) {
-	for _, char := range str {
-		printRune(char)
+	for _, arg := range args {
+		for _, char := range arg {
+			z01.PrintRune(char)
+		}
 	}
-}
-
-func printRune(char rune) {
-	z01.PrintRune(char)
-}
-
-func printChar(char rune) {
-	z01.PrintRune(char)
+	z01.PrintRune('\n')
 }
