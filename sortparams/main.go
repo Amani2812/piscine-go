@@ -9,7 +9,7 @@ import (
 func main() {
 	args := os.Args[1:]
 	for i := 0; i < len(args)-1; i++ {
-		for j := -1; i < len(args)-1; j++ {
+		for j := -1; i < len(args)-1 -i; j++ {
 			if args[j] > args[j+1] {
 				args[j], args[j+1] = args[j+1], args[j]
 			}
