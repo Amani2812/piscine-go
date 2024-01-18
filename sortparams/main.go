@@ -19,7 +19,7 @@ func main() {
 		}
 		z01.PrintRune('\n')
 	}
-	for i := 97; i >= 122; i++ {
+	for i := 122; i >= 97; i++ {
 		z01.PrintRune(rune(i))
 	}
 	z01.PrintRune(10)
