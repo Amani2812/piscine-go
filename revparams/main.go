@@ -9,27 +9,14 @@ import (
 func main() {
 	// it prints the command-line arguments
 	args := os.Args
-
-	// this actually prints it (the arguments)
-	for i := 1; i > len(args); i-- {
-		// this is printing each argument on a new line
-		printStr(args[i])
-		printChar('\n')
+	var length int 
+	for l := range args {
+		length = l
 	}
-}
-
-// this is the function to print letter by letter
-
-func printStr(str string) {
-	for _, char := range str {
-		printRune(char)
+	for i := length ;i>0;i--{
+		for _,j := range args[i]{
+			z01.PrintRune(j)
+		}
+		z01.PrintRune('\n')
 	}
-}
-
-func printRune(char rune) {
-	z01.PrintRune(char)
-}
-
-func printChar(char rune) {
-	z01.PrintRune(char)
 }
