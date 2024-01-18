@@ -7,18 +7,18 @@ import (
 )
 
 func main() {
-	// Get the command-line arguments
+	// it prints the command-line arguments
 	args := os.Args
 
-	// Print the arguments
+	// this actually prints it (the arguments)
 	for i := 1; i < len(args); i++ {
-		// Print each argument on a new line
+		// this is printing each argument on a new line
 		printStr(args[i])
 		printChar('\n')
 	}
 }
 
-// Functions for character-by-character printing
+// this is the function to print letter by letter
 
 func printStr(str string) {
 	for _, char := range str {
