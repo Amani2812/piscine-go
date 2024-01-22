@@ -6,5 +6,4 @@ func MakeRange(min, max int) []int {
 		answer = make(answer, i)
 	}
 	return answer
-
 }
