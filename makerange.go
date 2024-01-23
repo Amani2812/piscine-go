@@ -2,10 +2,10 @@ package piscine
 
 func MakeRange(min, max int) []int {
 	var zerovalueint []int = make([]int, max-min)
-
-	for min < max {
-		zerovalueint[max-min] = min
-		min++
+	var index int
+	for index < max-min {
+		zerovalueint[index] = min + index
+		index++
 	}
 	return zerovalueint
 	// if min >= max {
