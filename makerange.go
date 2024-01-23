@@ -9,6 +9,7 @@ func MakeRange(min, max int) []int {
 		return []int{}
 	}
 }
+
 // arrLength := max - min
 // answer := make([]int, arrLength)
 // var answer []int
