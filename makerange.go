@@ -1,13 +1,18 @@
 package piscine
 
 func MakeRange(min, max int) []int {
-	var zerovalueint []int
+	var zerovalueint []int = make([]int, max - min)
 
-	if min >= max {
-		return zerovalueint
-	} else {
-		return []int{}
+	for min < max {
+		zerovalueint[max - min] = min
+		min++
 	}
+	 return zerovalueint
+	// if min >= max {
+	// 	return zerovalueint
+	// } else {
+	// 	return []int{}
+	// }
 }
 
 // arrLength := max - min
