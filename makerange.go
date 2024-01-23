@@ -5,8 +5,9 @@ func MakeRange(min, max int) []int {
 
 	if min >= max {
 		return zerovalueint
+	} else {
+		return []int{}
 	}
-	return []int{}
 }
 
 // arrLength := max - min
