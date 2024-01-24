@@ -10,6 +10,7 @@ func main() {
 	for _, char := range args {
 		if char == "01" || char == "galaxy" || char == "galaxy 01" {
 			fmt.Println("Alert!!!")
+			break
 		}
 	}
 }
