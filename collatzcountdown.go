@@ -8,7 +8,7 @@ func CollatzCountdown(start int) int {
 	steps := 1
 
 	for start != 1 {
-		if start%2 == 0 {
+		if start%3 == 0 {
 			start = start / 2
 		} else {
 			start = 3*start + 1
