@@ -24,7 +24,7 @@ func main() {
 
 	setPoint(&stuff)
 
-	result := "x = " + stuff.x + " , y = " + stuff.y
+	result := "x = " + stuff.x + ", y = " + stuff.y
 
 	printStr(result)
 }
