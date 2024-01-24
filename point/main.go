@@ -1,13 +1,11 @@
 package main
 
-import	"github.com/01-edu/z01"
+import "github.com/01-edu/z01"
 
 type points struct {
 	x string
 	y string
 }
-
-
 
 func printStr(s string) {
 	for _, r := range s {
@@ -15,6 +13,7 @@ func printStr(s string) {
 	}
 	z01.PrintRune('\n')
 }
+
 func setPoint(ptr *points) {
 	ptr.x = "42"
 	ptr.y = "21"
@@ -25,7 +24,7 @@ func main() {
 
 	setPoint(&stuff)
 
-	result := "x = "+ stuff.x + " , y = "+ stuff.y
+	result := "x = " + stuff.x + " , y = " + stuff.y
 
 	printStr(result)
 }
