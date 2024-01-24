@@ -13,7 +13,7 @@ func main() {
 		return
 	}
 	if len(args) > 1 {
-		fmt.Println("Too manu arguments")
+		fmt.Println("Too many arguments")
 		return
 	}
 
