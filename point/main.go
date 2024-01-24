@@ -1,18 +1,31 @@
 package main
 
-import (
-	"github.com/01-edu/z01"
-)
+import	"github.com/01-edu/z01"
 
-func setPoint(ptr int) {
-	ptr.x = 42
-	ptr.y = 21
+type points struct {
+	x string
+	y string
+}
+
+
+
+func printStr(s string) {
+	for _, r := range s {
+		z01.PrintRune(r)
+	}
+	z01.PrintRune('\n')
+}
+func setPoint(ptr *points) {
+	ptr.x = "42"
+	ptr.y = "21"
 }
 
 func main() {
-	points := &point{}
+	stuff := points{}
 
-	setPoint(points)
+	setPoint(&stuff)
 
-	z01.PrintRune("x = %d, y = %d\n", points.x, points.y)
+	result := "x = "+ stuff.x + " , y = "+ stuff.y
+
+	printStr(result)
 }
