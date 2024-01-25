@@ -4,7 +4,7 @@ import "fmt"
 
 type Pilot struct {
 	Name     string
-	Life     float32
+	Life     float32 //only for numbers with decimals
 	Age      int
 	Aircraft string
 }
@@ -18,4 +18,4 @@ func main() {
 
 	fmt.Println(donnie)
 }
-const AIRCRAFT1 = 1
+const AIRCRAFT1 = (1)
