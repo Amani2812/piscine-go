@@ -4,7 +4,7 @@ import "fmt"
 
 type Pilot struct {
 	Name     string
-	Life     float32 //only for numbers with decimals
+	Life     float32
 	Age      int
 	Aircraft string
 }
