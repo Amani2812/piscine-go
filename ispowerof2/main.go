@@ -1,10 +1,12 @@
 package main
 
-import (
+import 
 	"github.com/01-edu/z01"
+
 	"strconv"
+
 	"os"
-)
+
 func printStr(s string) {
 	for _, r := range s {
 		z01.PrintRune(r)
@@ -27,7 +29,7 @@ func main() {
 	x := intnumber & (intnumber - 1)
 	if x == 0 {
 		printStr("true")
-	}else{
+	} else {
 		printStr("false")
 	}
 }
