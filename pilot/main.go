@@ -18,5 +18,4 @@ func main() {
 
 	fmt.Println(donnie)
 }
-
 const AIRCRAFT1 = 1
