@@ -1,34 +1,26 @@
 package main
 
 import (
+	"github.com/01-edu/z01"
 	"os"
 	"strconv"
-	"github.com/01-edu/z01"
 )
 
-func printStr(s string) {
-	for _, r := range s {
-		z01.PrintRune(r)
-	}
-	z01.PrintRune('\n')
+func isPowerOfTwo(n int)bool{
+	return n > 0 && (n&(n-1)) == 0
 }
 
 func main() {
 	args := os.Args[1:]
-	if len(args) > 1 || len(args) == 0 {
-		return
-	}
-	number := args[0]
-	intnumber, err := strconv.Atoi(number)
-	if err != nil {
-		// ... makes error
-		panic(err)
-	}
-
-	x := intnumber & (intnumber - 1)
-	if x == 0 {
-		printStr("true")
-	} else {
-		printStr("false")
+	if len(args) == 1 {
+		num, err := strconv.Atoi(args[0])
+		if err == nil {
+			result :=isPowerOfTwo(num)
+			if result{
+				z01.PrintRune("true")
+			} else {
+				z01.PrintRune("false")
+			}
+		}
 	}
 }
