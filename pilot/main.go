@@ -8,7 +8,7 @@ type Pilot struct {
 	Age      int
 	Aircraft string
 }
-const AIRCRAFT1 = (1)
+
 func main() {
 	var donnie Pilot
 	donnie.Name = "Donnie"
@@ -17,4 +17,4 @@ func main() {
 	donnie.Aircraft = "AIRCRAFT1"
 
 	fmt.Println(donnie)
-} 
+}
