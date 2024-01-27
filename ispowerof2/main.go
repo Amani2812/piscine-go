@@ -7,16 +7,15 @@ import (
 )
 
 func isPowerOfTwo(n int)bool {
-	
 	return n > 0 && (n&(n-1)) == 0
 }
 
 func main() {
 	args := os.Args[1:]
-	if len(args) == 1 {
-		num, err := strconv.Atoi(args[0])
+	if len(args) == 1{
+		num, err := strconv.Atoi(args[1:])
 		if err == nil {
-			result :=isPowerOfTwo(num)
+			result := isPowerOfTwo(num)
 			if result{
 				z01.PrintRune('t')
 				z01.PrintRune('r')
